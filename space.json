@@ -1,0 +1,8 @@
+{
+  "description": "A Vietnamese learning website for young children with a learning map of subjects, interactive lessons, stars, coins, game tickets, a virtual pet, and a parent corner. It is a full-feature framework version similar in structure and experience to vuihochocvui.com, with original content.",
+  "entry": "client/dist/index.html",
+  "name": "Website học cho bé - bản khung đầy đủ tính năng",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "website-hoc-cho-be-ban-khung-day-du-tinh-nang"
+}
